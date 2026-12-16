@@ -17,11 +17,15 @@ Short-term rental guests, vacation rental hosts, and property managers. StayWise
 | Piece | Where | Status |
 |---|---|---|
 | The repo | `README.md` | Started |
-| The documents | `documents/` and `documents.py` | Not started |
+| The documents | `documents/` and `documents.py` | completed |
 | The questions | `questions.json` | Not started |
 | The baseline | `baseline.py` and `BASELINE.md` | Not started |
 | The plan | `PLAN.md` | Not started |
 
 ## How to run it
 
-Nothing to run yet. The commands go here when the scripts exist.
+To load the property documents and run the two checks:
+
+```bash
+uv run documents.py
+```
