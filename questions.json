@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How many dedicated parking spaces are available for guests in Apartment 4?",
+    "answer": "Apartment 4 has two dedicated parking spaces. Guests should park only in spaces labeled 4.",
+    "source": "Welcome Guide Apt 4 English.txt"
+  },
+  {
+    "question": "What is the maximum number of overnight guests allowed in Apartment 2?",
+    "answer": "The maximum occupancy is eight overnight guests.",
+    "source": "guest-faq-and-policies-2.txt"
+  },
+  {
+    "question": "What beds and kitchen facilities are available in Apartment 3?",
+    "answer": "Apartment 3 has a king bed, two queen beds, a pull-out sofa and a fully equipped kitchen.",
+    "source": "WELCOME GUIDE Apt 3 English.txt"
+  },
+  {
+    "question": "When do guests need to check out?",
+    "answer": "Guests must check out by 11:00 AM and lock the entrance door.",
+    "source": "guest-faq-and-policies-2.txt"
+  },
+  {
+    "question": "What are the cancellation terms for a flexible short-term reservation?",
+    "answer": "Guests can cancel a flexible one-day rate reservation without charge until one day before arrival. Cancellations within one day of arrival are charged the full reservation price.",
+    "source": "guest-faq-and-policies-2.txt"
+  },
+  {
+    "question": "Is there an additional cleaning fee for a stay?",
+    "answer": "Yes. A cleaning fee of USD 100 per stay applies in addition to the accommodation price.",
+    "source": "guest-faq-and-policies-2.txt"
+  },
+  {
+    "question": "How long can an extended reservation last?",
+    "answer": "Reservations longer than 30 nights are accepted, up to a maximum of 90 nights, subject to availability.",
+    "source": "guest-faq-and-policies-2.txt"
+  },
+  {
+    "question": "Are parties allowed, and what are the quiet hours?",
+    "answer": "Parties and events are not permitted. Quiet hours are from 11:00 PM to 7:00 AM.",
+    "source": "guest-faq-and-policies-2.txt"
+  },
+  {
+    "question": "What is the Wi-Fi network name and password?",
+    "answer": "Not in my documents",
+    "source": null
+  },
+  {
+    "question": "Can I request a crib or baby bed for my stay?",
+    "answer": "Not in my documents",
+    "source": null
+  }
+]

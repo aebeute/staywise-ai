@@ -18,7 +18,7 @@ Short-term rental guests, vacation rental hosts, and property managers. StayWise
 |---|---|---|
 | The repo | `README.md` | Started |
 | The documents | `documents/` and `documents.py` | completed |
-| The questions | `questions.json` | Not started |
+| The questions | `questions.json` | completed |
 | The baseline | `baseline.py` and `BASELINE.md` | Not started |
 | The plan | `PLAN.md` | Not started |
 
