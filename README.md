@@ -19,7 +19,7 @@ Short-term rental guests, vacation rental hosts, and property managers. StayWise
 | The repo | `README.md` | Started |
 | The documents | `documents/` and `documents.py` | completed |
 | The questions | `questions.json` | completed |
-| The baseline | `baseline.py` and `BASELINE.md` | Not started |
+| The baseline | `baseline.py`, `baseline_answers.json` and `BASELINE.md` | Completed |
 | The plan | `PLAN.md` | Not started |
 
 ## How to run it
@@ -29,3 +29,26 @@ To load the property documents and run the two checks:
 ```bash
 uv run documents.py
 ```
+
+### Run the baseline evaluation
+
+Make sure Ollama is running and the qwen3:4b model
+is installed.
+
+Create a local `.env` file containing:
+
+```env
+API_KEY=not-required
+MODEL_URL=http://localhost:11434/api/chat
+MODEL_NAME=qwen3:4b
+```
+
+Run the baseline script:
+
+```bash
+uv run baseline.py
+```
+
+The results are saved in `baseline_answers.json`.
+The evaluation and findings are documented in
+`BASELINE.md`.
